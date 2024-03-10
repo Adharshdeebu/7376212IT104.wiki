@@ -21,6 +21,9 @@
 ![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/d0c2c2bf-c4f9-4ec8-8a67-f82a4bba454a)
 11.containerized docker image
 ![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/4c438da3-e4bb-4857-85da-c4f8b4335409)
+12.created another docker file and build the same image then runned the docker image ,the image size got reduced.
+![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/2833d5ca-3c78-4a1a-b240-48ef59fd77f6)
+
 
 
 
