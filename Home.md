@@ -22,7 +22,10 @@
 11.containerized docker image
 ![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/4c438da3-e4bb-4857-85da-c4f8b4335409)
 12.created another docker file and build the same image then runned the docker image ,the image size got reduced.
-![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/2833d5ca-3c78-4a1a-b240-48ef59fd77f6)
+![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/2833d5ca-3c78-4a1a-b240-48ef59fd77f6).
+13.Pushed the image to docker.
+![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/b278bf26-c1e4-4996-b69b-5cfd7850563a)
+
 
 
 
