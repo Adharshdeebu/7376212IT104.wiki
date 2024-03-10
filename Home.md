@@ -1,11 +1,11 @@
 1.Downloaded  and installed Vscode and go lang.
 2.checked whether go lang is installed by going to command prompt and typing the command "go version".
+![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/4f6f0c38-44b7-42ac-a22c-8b6f96c200ec)
 3.Downloaded and installed Postman s/w(for testing RestApi).
 4.Downloaded and installed Docker form Docker Desktop.
 5.Installed go lang extension in Vscode.
 6.Executed first go program.(commands : go build hello.go(artifact-converting to machine understandable code so hello.exe file is created),go run hello.go)
 ![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/315286fa-5ab3-41b2-abb2-33f304715ebd)
 ![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/f251094f-2278-4315-92ce-0fa7a594aa46)
-
-7.
-
+7.Used go mod init.
+8.created a new module.
