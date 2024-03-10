@@ -15,4 +15,7 @@
 8.created a new module.
 9.
 ![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/43cadd5e-44f2-40a5-b849-e3d800f0f2c9)
+10.Postman
+![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/1119fa0c-5296-4232-90c7-24e71531dba2)
+
 
