@@ -19,6 +19,9 @@
 ![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/1119fa0c-5296-4232-90c7-24e71531dba2)
 10.Created Docker Image:
 ![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/d0c2c2bf-c4f9-4ec8-8a67-f82a4bba454a)
+11.containerized docker image
+![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/4c438da3-e4bb-4857-85da-c4f8b4335409)
+
 
 
 
