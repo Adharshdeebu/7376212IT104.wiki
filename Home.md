@@ -25,6 +25,9 @@
 ![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/2833d5ca-3c78-4a1a-b240-48ef59fd77f6).
 13.Pushed the image to docker.
 ![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/b278bf26-c1e4-4996-b69b-5cfd7850563a)
+14.The image got pushed in docker container
+![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/27b4bbc6-f73f-4fda-9081-966f7be3b026)
+
 
 
 
