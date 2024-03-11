@@ -12,7 +12,11 @@
 ![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/315286fa-5ab3-41b2-abb2-33f304715ebd)
 ![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/f251094f-2278-4315-92ce-0fa7a594aa46)
 7.Used go mod init.
-8.created a new module.
+8.created a new module and called my code from another module.
+Module 1:
+![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/868032c7-205a-4b66-b80c-0eaa5089d846)
+Module 2:
+![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/f55cad9b-0f77-478d-b411-e2c30bf0158c)
 9.
 ![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/43cadd5e-44f2-40a5-b849-e3d800f0f2c9)
 10.Postman
