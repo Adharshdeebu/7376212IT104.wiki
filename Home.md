@@ -13,6 +13,9 @@
 ![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/f251094f-2278-4315-92ce-0fa7a594aa46)
 7.Used go mod init.
 8.created a new module and called my code from another module.
+steps involved:
+     1.create a folder for new module , and coded what i required.
+     2.
 Module 1:
 ![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/868032c7-205a-4b66-b80c-0eaa5089d846)
 Module 2:
