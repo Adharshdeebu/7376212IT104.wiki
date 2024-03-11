@@ -14,8 +14,10 @@
 7.Used go mod init.
 8.created a new module and called my code from another module.
 steps involved:
-     1.create a folder for new module , and coded what i required.
-     2.
+     1.create a folder for new module , and and initialized a module using the command "docker mod init".
+     2.go.mod was created inside which the path was available 
+     3.using that path we can call that module from another module.
+     4.if we have to import  the external module to the current code it can be done using "import <path of the module command>"
 Module 1:
 ![image](https://github.com/Adharshdeebu/7376212IT104/assets/159165908/868032c7-205a-4b66-b80c-0eaa5089d846)
 Module 2:
